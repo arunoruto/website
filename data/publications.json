@@ -32,7 +32,40 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
+    }
+  },
+  {
+    "citekey": "sander2026probing",
+    "type": "journal-article",
+    "bibType": "article",
+    "category": "journal",
+    "title": "Probing lunar swirls with a multimodal transformer: A masked autoencoder framework for heterogeneous planetary remote sensing",
+    "authors": [
+      "Tom Sander",
+      "Kay Wohlfarth",
+      "Mirza Arnaut",
+      "Marcel Hess",
+      "Christian Wöhler"
+    ],
+    "year": "2026",
+    "month": "11",
+    "venue": "Computers & Geosciences",
+    "publisher": "Elsevier BV",
+    "abstract": null,
+    "citations": 0,
+    "ids": {
+      "doi": "10.1016/j.cageo.2026.106319",
+      "scholar": null,
+      "orcidPutCode": 234865244
+    },
+    "links": {
+      "primary": "https://doi.org/10.1016/j.cageo.2026.106319",
+      "doi": "https://doi.org/10.1016/j.cageo.2026.106319"
+    },
+    "sync": {
+      "source": "orcid",
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -132,7 +165,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -166,7 +199,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -230,7 +263,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -260,7 +293,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -291,7 +324,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -311,7 +344,7 @@
     "venue": "AGU Fall Meeting Abstracts",
     "publisher": null,
     "abstract": null,
-    "citations": null,
+    "citations": 1,
     "ids": {
       "doi": null,
       "scholar": "BtfJWZkAAAAJ:_FxGoFyzp5QC",
@@ -319,11 +352,12 @@
     },
     "links": {
       "primary": "https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/1726008",
-      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=BtfJWZkAAAAJ&citation_for_view=BtfJWZkAAAAJ%3A_FxGoFyzp5QC"
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=BtfJWZkAAAAJ&citation_for_view=BtfJWZkAAAAJ%3A_FxGoFyzp5QC",
+      "scholarCitedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14793141776382897408"
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -356,7 +390,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -391,7 +425,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -429,7 +463,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -460,7 +494,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -495,7 +529,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -527,7 +561,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -559,7 +593,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -591,7 +625,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -622,7 +656,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -655,7 +689,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -688,7 +722,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   },
   {
@@ -743,7 +777,7 @@
     "venue": "51st Annual Lunar and Planetary Science Conference",
     "publisher": null,
     "abstract": null,
-    "citations": 2,
+    "citations": 3,
     "ids": {
       "doi": null,
       "scholar": "BtfJWZkAAAAJ:u-x6o8ySG0sC",
@@ -789,7 +823,7 @@
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-10-26"
+      "researchGateChecked": "2026-11-30"
     }
   }
 ]
