@@ -1,5 +1,39 @@
 [
   {
+    "citekey": "sander2026probing",
+    "type": "journal-article",
+    "bibType": "article",
+    "category": "journal",
+    "title": "Probing lunar swirls with a multimodal transformer: A masked autoencoder framework for heterogeneous planetary remote sensing",
+    "authors": [
+      "Tom Sander",
+      "Kay Wohlfarth",
+      "Mirza Arnaut",
+      "Marcel Hess",
+      "Christian Wöhler"
+    ],
+    "year": "2026",
+    "month": "11",
+    "venue": "Computers & Geosciences",
+    "publisher": "Elsevier BV",
+    "abstract": null,
+    "citations": 0,
+    "ids": {
+      "doi": "10.1016/j.cageo.2026.106319",
+      "scholar": "BtfJWZkAAAAJ:8k81kl-MbHgC",
+      "orcidPutCode": 234865244
+    },
+    "links": {
+      "primary": "https://doi.org/10.1016/j.cageo.2026.106319",
+      "doi": "https://doi.org/10.1016/j.cageo.2026.106319",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=BtfJWZkAAAAJ&citation_for_view=BtfJWZkAAAAJ%3A8k81kl-MbHgC"
+    },
+    "sync": {
+      "source": "orcid",
+      "researchGateChecked": "2026-12-07"
+    }
+  },
+  {
     "citekey": "arnaut2026widefield",
     "type": "journal-article",
     "bibType": "article",
@@ -36,36 +70,36 @@
     }
   },
   {
-    "citekey": "sander2026probing",
-    "type": "journal-article",
-    "bibType": "article",
-    "category": "journal",
-    "title": "Probing lunar swirls with a multimodal transformer: A masked autoencoder framework for heterogeneous planetary remote sensing",
+    "citekey": "whler2026optical",
+    "type": "conference-paper",
+    "bibType": "inproceedings",
+    "category": "conference",
+    "title": "Optical Imaging Polarimetry of the Coma and Tail of the Short-periodical Comet 10P/Tempel 2",
     "authors": [
-      "Tom Sander",
-      "Kay Wohlfarth",
-      "Mirza Arnaut",
-      "Marcel Hess",
-      "Christian Wöhler"
+      "C Wöhler",
+      "M Arnaut",
+      "P Halder",
+      "G Ahuja",
+      "S Ganesh"
     ],
     "year": "2026",
-    "month": "11",
-    "venue": "Computers & Geosciences",
-    "publisher": "Elsevier BV",
-    "abstract": null,
-    "citations": 0,
+    "month": "09",
+    "venue": "Workshop on the Integrated Science of Comets: From Laboratory Studies of Cometary Materials to Remote Observations",
+    "publisher": null,
+    "abstract": "We discuss new optical imaging polarimetric observations of the exceptionally short-periodical comet 10/Tempel 2 in the SLOAN r band, covering its coma and dust tail. First results of numerical dust modeling are given.",
+    "citations": null,
     "ids": {
-      "doi": "10.1016/j.cageo.2026.106319",
-      "scholar": null,
-      "orcidPutCode": 234865244
+      "doi": null,
+      "scholar": "BtfJWZkAAAAJ:MXK_kJrjxJIC",
+      "orcidPutCode": null
     },
     "links": {
-      "primary": "https://doi.org/10.1016/j.cageo.2026.106319",
-      "doi": "https://doi.org/10.1016/j.cageo.2026.106319"
+      "primary": "https://scixplorer.org/abs/2026LPICo3165.4033W/abstract",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=BtfJWZkAAAAJ&citation_for_view=BtfJWZkAAAAJ%3AMXK_kJrjxJIC"
     },
     "sync": {
-      "source": "orcid",
-      "researchGateChecked": "2026-11-30"
+      "source": "scholar",
+      "researchGateChecked": "2026-12-07"
     }
   },
   {
