@@ -1,6 +1,6 @@
 [
   {
-    "citekey": "sander2026probing",
+    "citekey": "sander2027probing",
     "type": "journal-article",
     "bibType": "article",
     "category": "journal",
@@ -12,8 +12,8 @@
       "Marcel Hess",
       "Christian Wöhler"
     ],
-    "year": "2026",
-    "month": "11",
+    "year": "2027",
+    "month": "02",
     "venue": "Computers & Geosciences",
     "publisher": "Elsevier BV",
     "abstract": null,
@@ -133,7 +133,7 @@
     },
     "sync": {
       "source": "scholar",
-      "researchGateChecked": "2026-11-09"
+      "researchGateChecked": "2026-12-15"
     }
   },
   {
@@ -163,11 +163,12 @@
     "links": {
       "primary": "https://doi.org/10.5194/epsc2026-883",
       "doi": "https://doi.org/10.5194/epsc2026-883",
-      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=BtfJWZkAAAAJ&citation_for_view=BtfJWZkAAAAJ%3A0EnyYjriUFMC"
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=BtfJWZkAAAAJ&citation_for_view=BtfJWZkAAAAJ%3A0EnyYjriUFMC",
+      "researchgate": "https://www.researchgate.net/publication/414541072_Investigating_Lunar_Swirls_Using_a_Multimodal_Transformer_A_Masked_Autoencoder_Approach_for_Integrating_Heterogeneous_Planetary_Remote_Sensing_Data"
     },
     "sync": {
       "source": "orcid",
-      "researchGateChecked": "2026-11-09"
+      "researchGateChecked": "2026-12-15"
     }
   },
   {
